@@ -2,6 +2,8 @@
 
 A lightweight, dark-mode native desktop weather instrument panel built in Python (`tkinter`) for Ecowitt weather stations running CumulusMX on Linux.
 
+![WS3900 Live Weather Gauges](assets/screenshot.png)
+
 ## Features
 - **Zero Web Browser Required:** Runs as a standalone, resizable native Linux desktop window.
 - **Three Live Analog Dials:** Outdoor Temperature (with daily high/low markers), Wind Speed & Gust (0–100+ mph scale), and a rotating 16-point Wind Direction Compass.
